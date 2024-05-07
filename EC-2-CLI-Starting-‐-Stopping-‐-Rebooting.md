@@ -1,12 +1,12 @@
-## Starting  
+### Starting  
 
 aws ec2 start-instances --instance-ids <instance-id>  
 
 
-## Stopping  
+### Stopping  
 
 aws ec2 stop-instances --instance-ids <instance-id>  
 
-## Rebooting  
+### Rebooting  
 
 aws ec2 reboot-instances --instance-ids <instance-id>
