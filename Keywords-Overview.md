@@ -31,7 +31,7 @@ Tags = Identify a group of certain Machines
 Amazon **Marketplace** = Buying and Selling SaaS  
 **Bedrock** = generative AI  
 **Elastic Beanstock** = automated setting up of environments (is PaaS)  
-  
+**ECS** = **E**lastic **C**ontainer **S**ervice
 
 **PaaS** = **P**latform **a**s **a** **S**ervice /  can also be FaaS = Function as a Service (For Programming)    
 **Iaas** = **I**nfrastructure **a**s **a** **S**ervice  
