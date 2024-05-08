@@ -1,11 +1,10 @@
 # Structure:
 command - option - argument
  
- 
 # commands:
 
 * pwd -> print working directory
-* cd -> change directory
+* * * cd -> change directory
 * whoami -> username
 * id -> shows Ids
 *    user, group, …
