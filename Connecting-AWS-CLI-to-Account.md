@@ -21,4 +21,4 @@ aws_session_token=one long token
 
 $ aws s3 ls
 
-# if nothing shows it works, or if it shows the aws s3 buckets
+if nothing shows it works, or if it shows the aws s3 buckets
