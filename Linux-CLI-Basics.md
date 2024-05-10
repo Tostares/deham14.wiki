@@ -3,29 +3,29 @@
  
 # commands:
 
-`pwd` print working directory
-* cd -> change directory
-* whoami -> username
-* id -> shows Ids
-* * user, group, …
-* hostname -> the machines name
-* uptime -> how long is the machine running
-* date -> todays date
-* cal -> (on mac) shows calender
-* clear -> clears screen
-* echo -> repeats the argument
-* touch -> creates files
-* cat -> shows content
-* vim -> texteditor
-* * mode-controlled
-* * * i -> insert mode
-* * * esc -> to exit mode
-* * * :wq -> write & quit (to save it)
-* nano -> texteditor
-* history -> shows last commands
-* rm -> removes file permanently
-* * rm -r -> removes directory with all files in it
-* mkdir -> make directory
+`pwd` prints working directory
+`cd` changes directory
+`whoami` shows own username
+`id` shows Ids
+- user, group, …
+`hostname` shows the machines name
+`uptime` shows how long the machine is running
+`date` today's date
+`cal` (on mac) shows calendar
+`clear` clears screen
+`echo` repeats the argument
+`touch` creates files
+`cat` shows content
+`vim` opens Vim texteditor
+- mode-controlled texteditor
+  - `-i` accesses insert mode
+  - `esc` to exit current mode
+  - `:wq` write & quit (to save and quit)
+`nano` opens nano texteditor
+`history` shows last used commands
+`rm` removes file permanently
+- `rm -r` removes directory with all files in it
+`mkdir` -> make directory
 * * multiple directories possible with a space inbetween
 * * a space in the folders name only works within quotes
 * * best practice: new_folder - with an underscore
