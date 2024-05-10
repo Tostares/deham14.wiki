@@ -1,5 +1,5 @@
 # Structure:
-- command - option - argument
+command - option - argument
  
 # commands:
 
@@ -49,5 +49,5 @@
 `>>` redirects and adds to existing file content\
  
 # notes:
-- pressing Tab to autocomplete\
-- pressing Tab twice -> shows possibilities\
+- pressing Tab to autocomplete a command\
+- pressing Tab twice shows possible completions
