@@ -6,7 +6,7 @@ command - option - argument
 `pwd` prints working directory\
 `cd` changes directory\
 `whoami` shows own username\
-`id` shows Ids\
+`id` shows Ids
 - user, group, …
 
 `hostname` shows the machines name\
