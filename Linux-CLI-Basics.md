@@ -1,10 +1,10 @@
 # Structure:
-* command - option - argument
+- command - option - argument
  
 # commands:
 
-`pwd` prints working directory
-`cd` changes directory
+`pwd` prints working directory\
+`cd` changes directory\
 `whoami` shows own username
 `id` shows Ids
 - user, group, …
