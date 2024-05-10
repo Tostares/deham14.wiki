@@ -8,6 +8,7 @@
 `whoami` shows own username
 `id` shows Ids
 - user, group, …
+
 `hostname` shows the machines name
 `uptime` shows how long the machine is running
 `date` today's date
