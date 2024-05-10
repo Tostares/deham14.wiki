@@ -37,7 +37,7 @@
 `cd` changes directory\
 - without anything it changes to the home directory\
 - `cd ..` changes to parent directory\
-- `cd /<Directory>` changes to specific directory\
+- `cd /> Directory` changes to specific directory\
 * man -> shows manual page\
 * > -> redirects\
 * * e.g. echo "hi" > output.txt\
