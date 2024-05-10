@@ -49,5 +49,5 @@ command - option - argument
 `>>` redirects and adds to existing file content\
  
 # notes:
-- pressing Tab to autocomplete a command\
+- pressing Tab to autocomplete a command
 - pressing Tab twice shows possible completions
