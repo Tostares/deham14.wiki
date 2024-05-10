@@ -41,7 +41,7 @@ command - option - argument
 - `cd /"Directory"` changes to specific directory
 
 `man` shows manual page\
-`>` redirects\
+`>` redirects
 - e.g. `echo "hi" > output.txt`
   - redirects the first command to the textfile
 - overwrite existing file content
