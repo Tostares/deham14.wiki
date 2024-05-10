@@ -8,6 +8,7 @@
 `whoami` shows own username\
 `id` shows Ids\
 - user, group, …\
+
 `hostname` shows the machines name\
 `uptime` shows how long the machine is running\
 `date` today's date\
@@ -21,10 +22,12 @@
   - `-i` accesses insert mode\
   - `esc` to exit current mode\
   - `:wq` write & quit (to save and quit)\
+
 `nano` opens nano texteditor\
 `history` shows last used commands\
 `rm` removes file permanently\
 - `rm -r` removes directory with all files in it\
+
 `mkdir` -> make directory\
 * * multiple directories possible with a space inbetween\
 * * a space in the folders name only works within quotes\
