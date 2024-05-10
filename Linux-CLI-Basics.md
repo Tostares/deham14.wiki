@@ -3,7 +3,7 @@
  
 # commands:
 
-* pwd -> print working directory
+`pwd` print working directory
 * cd -> change directory
 * whoami -> username
 * id -> shows Ids
