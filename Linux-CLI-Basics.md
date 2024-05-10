@@ -7,7 +7,7 @@
 `cd` changes directory\
 `whoami` shows own username\
 `id` shows Ids\
-- user, group, …\
+- user, group, …
 
 `hostname` shows the machines name\
 `uptime` shows how long the machine is running\
@@ -18,26 +18,26 @@
 `touch` creates files\
 `cat` shows content\
 `vim` opens Vim texteditor\
-- mode-controlled texteditor\
-  - `-i` accesses insert mode\
-  - `esc` to exit current mode\
-  - `:wq` write & quit (to save and quit)\
+- mode-controlled texteditor
+  - `-i` accesses insert mode
+  - `esc` to exit current mode
+  - `:wq` write & quit (to save and quit
 
 `nano` opens nano texteditor\
 `history` shows last used commands\
 `rm` removes file permanently\
-- `rm -r` removes directory with all files in it\
+- `rm -r` removes directory with all files in it
 
 `mkdir` -> make directory\
-- creating multiple directories is possible with a space in between\
-- a space in the folders name only works within quotes\
-- best practice: new_folder - with an underscore\
+- creating multiple directories is possible with a space in between
+- a space in the folders name only works within quotes
+- best practice: new_folder - with an underscore
 `rmdir` removes directory\
 `ls` lists directory content\
 `cd` changes directory\
-- without anything it changes to the home directory\
-- `cd ..` changes to parent directory\
-- `cd /> Directory` changes to specific directory\
+- without anything it changes to the home directory
+- `cd ..` changes to parent directory
+- `cd /"Directory"` changes to specific directory
 * man -> shows manual page\
 * > -> redirects\
 * * e.g. echo "hi" > output.txt\
