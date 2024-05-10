@@ -32,18 +32,21 @@
 - creating multiple directories is possible with a space in between
 - a space in the folders name only works within quotes
 - best practice: new_folder - with an underscore
+
 `rmdir` removes directory\
 `ls` lists directory content\
 `cd` changes directory\
 - without anything it changes to the home directory
 - `cd ..` changes to parent directory
 - `cd /"Directory"` changes to specific directory
-* man -> shows manual page\
-* > -> redirects\
-* * e.g. echo "hi" > output.txt\
-* * redirects the first command to the textfile\
-* * might overwrite file content\
-* >> -> redirects and adds to existing file content\
+
+`man` shows manual page\
+`>` redirects\
+- e.g. `echo "hi" > output.txt`
+  - redirects the first command to the textfile
+- overwrite existing file content
+
+`>>` redirects and adds to existing file content\
  
 # notes:
 - pressing Tab to autocomplete\
