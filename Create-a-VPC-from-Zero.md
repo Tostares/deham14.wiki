@@ -23,8 +23,6 @@ aws ec2 create-route-table --vpc-id _vpc-id_
 # Add a default route (0.0.0.0/0) to the internet gateway
 aws ec2 create-route --route-table-id rtb-id --destination-cidr-block 0.0.0.0/0 --gateway-id igw-id 
 
-aws ec2 create-route-table --vpc-id vpc-id
-
 
 aws ec2 associate-route-table --subnet-id _subnet-id_ --route-table-id _route-table-id_
 
