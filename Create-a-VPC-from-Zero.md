@@ -10,7 +10,7 @@ aws ec2 create-subnet --vpc-id _vpc-id_ --cidr-block 10.0.1.0/24 --availability-
 aws ec2 create-subnet --vpc-id _vpc-id_ --cidr-block 10.0.3.0/24 --availability-zone us-west-2b
 
 
-#create IGW (Internet Gateway)  
+# create IGW (Internet Gateway)  
 aws ec2 create-internet-gateway --tag-specifications 'ResourceType=internet-gateway,Tags=[{Key=Name,Value=fluffyway}]'
 
 
