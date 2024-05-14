@@ -1,4 +1,4 @@
-aws ec2 run-instances --image-id _"ami-086f060214da77a16"_ --count 1 --instance-type t2.micro --key-name _"vockey"_ --security-group-ids _"sg-07d118bc514693cee"_ --subnet-id _"subnet-0c3616dad0f341f8f"_ --associate-public-ip-address --query 'Instances[0].InstanceId' --output text
+aws ec2 run-instances --image-id _"ami-id"_ --count 1 --instance-type t2.micro --key-name _"vockey"_ --security-group-ids _"sg-id"_ --subnet-id _"subnet-id"_ --associate-public-ip-address --query 'Instances[0].InstanceId' --output text
 
 
 
