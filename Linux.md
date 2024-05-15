@@ -56,7 +56,7 @@ command - option - argument
 `grep` reading a file + looking for a string
 - e.g. grep samuel /etc/passwd
 - Options:
-		§ -c -> adds a comment
+$ -c -> adds a comment
 		§ -e -> adds expiration date
 		§ -d -> defines home directory
 - usermod -> user modification
