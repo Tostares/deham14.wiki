@@ -32,7 +32,7 @@ if no error shows it works.
 
 
 
-# Getting Information from CLI
+# Getting Information via CLI
 
 Basically just AWS ec2 describe-"what you need"
 
@@ -64,6 +64,20 @@ aws ec2 run-instances \
 --query "'Instances[0].InstanceId'" \ # Specifies the output to only return the instance ID
 --output "text" # Specifies the output format as plain text
 ```
+
+
+
+
+# EC2 - Start/Stop/Reboot
+
+Starting
+`aws ec2 start-instances --instance-ids`
+
+Stopping
+`aws ec2 stop-instances --instance-ids`
+
+Rebooting
+`aws ec2 reboot-instances --instance-ids`
 
 
 
