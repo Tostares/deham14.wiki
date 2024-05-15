@@ -54,36 +54,33 @@ command - option - argument
 
 `useradd` creates user account + home directory\
 `grep` reading a file + looking for a string
-- e.g. grep samuel /etc/passwd
+- `grep <wordYouLookFor> <whereYouLook>`
 - Options:
-$ -c -> adds a comment
-		§ -e -> adds expiration date
-		§ -d -> defines home directory
-- usermod -> user modification
-	○ Options:
-		§ -c -> adds/changes a comment
-		§ -e -> adds/changes expiration date
-		§ -aG adds user to a group
-- | -> redirects a command to an other command
-	○ e.g. ls /etc/passwd | grep hello: ls /etc/passwd
-		§ ???
-- userdel -> user deletion
-	○ option:
-		§ -r -> deletes also home directory
-- passwd -> changes password
-	○ root can change others users password
-- groupadd
-- groupmod
-	○ -n -> rename the group
-- groupdel
-- gpasswd -> adds user to a group
-	○ alternative to usermod -aG
-- su -> switches to root with user environment
-- su - -> switches to root with root environment
-- su "username" -> switches to user
-- sudo -> executes as root
-	○ options
-		§ -lU -> shows your sudo privilidges
+  - `-c` adds a comment
+  - `-e` adds expiration date
+  - `-d` defines home directory
+`usermod` user modification
+- Options:
+  - `-c` adds/changes a comment
+  - `-e` adds/changes expiration date
+  - `-aG` adds user to a group
+`|` redirects a command to an other command
+- e.g. `ls /etc/passwd | grep hello`
+`userdel` user deletion
+- `-r` deletes also home directory
+`passwd` changes password
+- root can change other users password
+`groupadd`
+`groupmod`
+- `-n` -> rename the group
+`groupdel`deletes group
+`gpasswd` adds user to a group
+- alternative to `usermod -aG`
+`su` switches to root with user environment
+`su -` switches to root with root environment
+`su <username>` switches to specific user
+`sudo` executes as root
+- `-lU` shows your sudo privilidges
 	- ps - processstatus
 	- who - displays who is on the system
 	- wc -> word count 
