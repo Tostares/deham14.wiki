@@ -29,6 +29,9 @@ check if it works
 'aws s3 ls`
 if no error shows it works.
 
+
+
+
 # Getting Information from CLI
 
 Basically just AWS ec2 describe-"what you need"
@@ -38,6 +41,8 @@ Basically just AWS ec2 describe-"what you need"
 `aws ec2 describe-security-groups`
 
 `aws ec2 describe-key-pairs`
+
+
 
 
 # Creating EC2 Machine
@@ -60,15 +65,17 @@ aws ec2 run-instances \
 --output "text" # Specifies the output format as plain text
 ```
 
+
+
+
 # Creating a VPC with subnets
-
-
 
 1. Create a VPC
 CIDR Block: 10.0.0.0/16)
 ```
 aws ec2 create-vpc --cidr-block 10.0.0.0/16 --tag-specifications 'ResourceType=vpc,Tags=[{Key=Name,Value=MyVPC},{Key=Environment,Value=Production}]'
 ```
+
 2. Create subnets
 CIDR Blocks:
 - 10.0.0.0/24
@@ -84,13 +91,16 @@ CIDR Blocks:
 
 `aws ec2 create-subnet --vpc-id vpc-id --cidr-block 10.0.3.0/24 --availability-zone us-west-2b`
 
+
 3. Create IGW (Internet Gateway)
 
 'aws ec2 create-internet-gateway --tag-specifications 'ResourceType=internet-gateway,Tags=[{Key=Name,Value=fluffyway}]'`
 
+
 4. Attach IGW to VPC
 
 `aws ec2 attach-internet-gateway --internet-gateway-id igw-id --vpc-id vpc-id`
+
 
 5. Create Route Tables
 
@@ -100,11 +110,13 @@ Add a default route (0.0.0.0/0) to the internet gateway
 
 `aws ec2 create-route --route-table-id rtb-id --destination-cidr-block 0.0.0.0/0 --gateway-id igw-id`
 
+
 6. Accociate route tables to subnets
 
 `aws ec2 associate-route-table --subnet-id subnet-id --route-table-id route-table-id`
 
 `aws ec2 associate-route-table --subnet-id subnet-id --route-table-id rtb-id`
+
 
 ## Creating the EC2 within the public Subnet
 
@@ -115,6 +127,7 @@ Add a default route (0.0.0.0/0) to the internet gateway
 `aws ec2 authorize-security-group-ingress --group-id sg-id --protocol tcp --port 22 --cidr 0.0.0.0/0`
 
 `aws ec2 authorize-security-group-ingress --group-id sg-id --protocol tcp --port 80 --cidr 0.0.0.0/0`
+
 
 8. Create EC2 with Webserver
 
@@ -128,6 +141,8 @@ USER DATA
 Hello From Your Web Server!
 ' > /var/www/html/index.html
 ```
+
+
 
 
 # Uploading Big Files
