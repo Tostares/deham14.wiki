@@ -50,6 +50,7 @@ command - option - argument
  
 `tail` displays the last 10 lines
 - `-n` adjust the number of lines
+
 `head` displays the first 10 lines
 
 `useradd` creates user account + home directory\
@@ -59,43 +60,56 @@ command - option - argument
   - `-c` adds a comment
   - `-e` adds expiration date
   - `-d` defines home directory
+
 `usermod` user modification
 - Options:
   - `-c` adds/changes a comment
   - `-e` adds/changes expiration date
   - `-aG` adds user to a group
+
 `|` redirects a command to an other command
 - e.g. `ls /etc/passwd | grep hello`
+
 `userdel` user deletion
 - `-r` deletes also home directory
+
 `passwd` changes password
 - root can change other users password
+
 `groupadd`\
 `groupmod`
 - `-n` -> rename the group
+
 `groupdel`deletes group\
 `gpasswd` adds user to a group
 - alternative to `usermod -aG`
+
 `su` switches to root with user environment\
 `su -` switches to root with root environment\
 `su <username>` switches to specific user\
 `sudo` executes as root
 - `-lU` shows your sudo privilidges
+
 `ps` shows process status\
 `who` displays who is on the system
 `wc` word count 
 - also for lines, character, bytes
+
 `set -o noclobber` prevents from overwriting existing files\
 `awk` scripting tool
 - writing small programs to transform data
 - defines variables
+
 `tee` output to screen and file
 - e.g. `cat file1 | tee file2`
+
 `cut` cuts from lines of text
 - by character, byte position or delimiter
+
 `sed` non-interactive text editor
 - edits data based
 - e.g. change user-x for user-y
+
 `sort` sorts output
 
 
