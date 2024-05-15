@@ -1,5 +1,7 @@
 # Connecting AWS Account to AWS CLI
 
+get the Access Keys (in our case from the Sandbox)
+
 'aws configure'
 
 fill in the info:
