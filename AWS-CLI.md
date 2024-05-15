@@ -118,7 +118,7 @@ Add a default route (0.0.0.0/0) to the internet gateway
 `aws ec2 associate-route-table --subnet-id subnet-id --route-table-id rtb-id`
 
 
-## Creating the EC2 within the public Subnet
+Creating the EC2 within the public Subnet
 
 7. Create Security Group and Rules
 
