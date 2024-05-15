@@ -1,7 +1,7 @@
-# Structure
+# Command Overview
+
+Command-Structure:
 command - option - argument
- 
-# Commands
 
 `pwd` prints working directory\
 `cd` changes directory\
@@ -48,6 +48,6 @@ command - option - argument
 
 `>>` redirects and adds to existing file content
  
-# Notes
+Notes
 - pressing Tab to autocomplete a command
 - pressing Tab twice shows possible completions
