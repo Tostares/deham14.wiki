@@ -29,7 +29,7 @@ aws ec2 run-instances \
 --output "text" # Specifies the output format as plain text
 ```
 
-#Uploading Big Files
+# Uploading Big Files
 
 `aws s3 cp large_test_file s3://DOC-EXAMPLE-BUCKET/ --metadata md5="examplemd5value1234/4Q"`
 
