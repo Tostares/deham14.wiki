@@ -1,3 +1,32 @@
+# Connecting AWS Account to AWS CLI
+
+'aws configure'
+
+fill in the info:
+```
+AWS Access Key ID:  aws_access_key_"id=key"
+AWS Secret Access Key: "aws_secret_access_key=secret_key"
+Default region name: "region"
+Default Output format: "json"
+```
+
+update the credentials file:
+
+`cd .aws`
+
+`nano credentials` 
+
+insert:
+```
+[default]
+aws_access_key_id=id_key
+aws_secret_access_key=access_key
+aws_session_token=one long token
+```
+check if it works
+'aws s3 ls`
+if no error shows it works.
+
 # Getting Information from CLI
 
 Basically just AWS ec2 describe-"what you need"
