@@ -145,9 +145,8 @@ Creating the EC2 within the public Subnet
 
 8. Create EC2 with Webserver
 
-```
-aws ec2 run-instances --image-id ami-id --count 1 --instance-type t2.micro --key-name vockey --security-group-ids sg-id --subnet-id subnet-id
-```
+`aws ec2 run-instances --image-id ami-id --count 1 --instance-type t2.micro --key-name vockey --security-group-ids sg-id --subnet-id subnet-id`
+
 
 USER DATA
 ```
