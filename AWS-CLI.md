@@ -48,9 +48,9 @@ Basically just AWS ec2 describe-"what you need"
 # Creating EC2 Machine
 
 format option 1:
-```
-aws ec2 run-instances --image-id "ami-id" --count 1 --instance-type t2.micro --key-name "vockey" --security-group-ids "sg-id" --subnet-id "subnet-id" --associate-public-ip-address --query 'Instances[0].InstanceId' --output text
-```
+
+'aws ec2 run-instances --image-id "ami-id" --count 1 --instance-type t2.micro --key-name "vockey" --security-group-ids "sg-id" --subnet-id "subnet-id" --associate-public-ip-address --query 'Instances[0].InstanceId' --output text`
+
 format option 2 (with explanations):
 ```
 aws ec2 run-instances \
@@ -86,9 +86,9 @@ Rebooting
 
 1. Create a VPC
 CIDR Block: 10.0.0.0/16)
-```
-aws ec2 create-vpc --cidr-block 10.0.0.0/16 --tag-specifications 'ResourceType=vpc,Tags=[{Key=Name,Value=MyVPC},{Key=Environment,Value=Production}]'
-```
+
+'aws ec2 create-vpc --cidr-block 10.0.0.0/16 --tag-specifications 'ResourceType=vpc,Tags=[{Key=Name,Value=MyVPC},{Key=Environment,Value=Production}]'`
+
 
 2. Create subnets
 CIDR Blocks:
