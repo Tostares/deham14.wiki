@@ -108,7 +108,7 @@ CIDR Blocks:
 
 3. Create IGW (Internet Gateway)
 
-'aws ec2 create-internet-gateway --tag-specifications 'ResourceType=internet-gateway,Tags=[{Key=Name,Value=fluffyway}]'`
+`aws ec2 create-internet-gateway --tag-specifications 'ResourceType=internet-gateway,Tags=[{Key=Name,Value=fluffyway}]'`
 
 
 4. Attach IGW to VPC
@@ -118,7 +118,7 @@ CIDR Blocks:
 
 5. Create Route Tables
 
-'aws ec2 create-route-table --vpc-id vpc-id'
+`aws ec2 create-route-table --vpc-id vpc-id`
 
 Add a default route (0.0.0.0/0) to the internet gateway
 
