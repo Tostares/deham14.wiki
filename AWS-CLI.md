@@ -26,7 +26,7 @@ aws_secret_access_key=access_key
 aws_session_token=one long token
 ```
 check if it works
-'aws s3 ls`
+`aws s3 ls`
 if no error shows it works.
 
 
@@ -49,7 +49,7 @@ Basically just AWS ec2 describe-"what you need"
 
 format option 1:
 
-'aws ec2 run-instances --image-id "ami-id" --count 1 --instance-type t2.micro --key-name "vockey" --security-group-ids "sg-id" --subnet-id "subnet-id" --associate-public-ip-address --query 'Instances[0].InstanceId' --output text`
+`aws ec2 run-instances --image-id "ami-id" --count 1 --instance-type t2.micro --key-name "vockey" --security-group-ids "sg-id" --subnet-id "subnet-id" --associate-public-ip-address --query 'Instances[0].InstanceId' --output text`
 
 format option 2 (with explanations):
 ```
