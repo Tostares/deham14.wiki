@@ -76,3 +76,11 @@ Macie = managed data security and data privacy service (uses ML to discover and 
 **Iaas** = **I**nfrastructure **a**s **a** **S**ervice  
 **Saas** = **S**oftware **a**s **a** **S**ervice  
 **IDaS** = **I**dentity **a**s **a** **S**ervice  
+
+Ingress = inbound rules  
+Egress = outbound rules  
+
+Impersonation = Impersonating a role or IAM/Identity    
+
+Ephemeral = volatile storage  
+Persistent = persistent storage  
