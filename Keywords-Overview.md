@@ -5,7 +5,7 @@
 **IOO** = Input Output Operations per seconds  
 **TCO** = Total cost of Ownership  
 **AMI** = Amazon Machine Image   
-**ACC **= Amazon Cost calculator   
+**ACC**= Amazon Cost calculator   
 **VPC** = Virtual Private Cloud  
 **ACL** = Access Controllers   
 **NACL** = Network Access Controllers  
