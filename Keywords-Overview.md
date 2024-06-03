@@ -18,24 +18,42 @@ Amazon **EFS** = Elastic File Storage
 Scale **out** = Horizontal Scaling  
 Scale **up** = Vertical Scaling  
 Tags = Identify a group of certain Machines  
-BYOL = Bring Your Own License model  
-BYOD = Bring Your Own Desktop model  
-CRR = Cross Region Replication (in S3)  
-IGW = Internet Gateway  
+**BYOL** = Bring Your Own License model  
+**BYOD** = Bring Your Own Desktop model  
+**CRR** = Cross Region Replication (in S3)  
+**IGW** = Internet Gateway  
 Defense Layer of Security  
-NAT =  Network Address Translation  
-VPN = Virtual Private Network  
-RFC 1918 = IP address ranges industry standard  
-Split-Horizon DNS = access based on location (inside or outside of VPC)  
-Sovereign Cloud = soon in europe for example  
-ALB = Application Load Balancer  
-NLB = Network Load Balancer  
-GLB = Gateway Load balancer  
-DLS = Defense Layers of Security  
-VPC Flow Log = notes the traffic from unknown networks  
-PII = Personal Identification   
-MITM = Man In The Middle (attack)  
-SCM = Software Control Management  
+**NAT** =  Network Address Translation  
+**VPN**= Virtual Private Network  
+**RFC 1918** = IP address ranges industry standard  
+**Split-Horizon DNS** = access based on location (inside or outside of VPC)  
+**Sovereign Cloud** = soon in europe for example  
+**ALB** = Application Load Balancer  
+**NLB** = Network Load Balancer  
+**GLB** = Gateway Load balancer  
+**DLS** = Defense Layers of Security  
+**VPC Flow Log** = notes the traffic from unknown networks  
+**PII** = Personal Identification   
+**MITM** = Man In The Middle (attack)  
+**SCM** = Software Control Management
+**Bastion Servers** (Jump Boxes/Jump Servers) = give access to internal or private network from external network
+**AAA** = Authentication, Authorization, and Accounting 
+**IPS** = Intrusion Prevention System
+**MDM** = Mobile Device Management
+**DMZ** = Demilitarized Zone
+**LAMP Stack** = Linux Apache MySQL PHP
+Principle of least privilige
+**Stateful** = allows the same inbound rules AS outbound rules 
+**DHCP** = Dynamic Host Control Protocol
+**DAC** = Discretionary Access Control 
+**ETL** = Extract, Transform and Load
+Vulnerability
+Symmetric Encryption:
+ - AES 256
+	- 
+Asymmetric Encryption:
+ - 
+  
 
 ### AWS Systems: 
 **Cloud Formation** = Automate Infrastructure/Setup (Template with JSON/YAML)  
@@ -70,7 +88,16 @@ GLB = Gateway Load balancer
 Guardrails = safeguards for generative AI (responsible AI)  
 DLM = Data Lifecycle Manager  
 CM = Certificate Manager  
-Macie = managed data security and data privacy service (uses ML to discover and protect sensitive data)  
+**Macie** = managed data security and data privacy service (uses ML to discover and protect sensitive data)
+**Inspector** = automated vulnerability management service
+**Config** = use to asses, audit, and evaluate the config of AWS resources
+Patch Manager with AWS Systems Manager
+**Advisor** = helps you keep your environment safe
+**GuardDuty** = Provides intelligent threat detection to protect your AWS accounts and workloads
+**KMS** = Key Management Service
+**CloudHSM** = cloud based hardware security module
+**Parameter Store** = Store credentials and so on (is in Systems Manager)
+**169.254.169.254** = metadata IP  
 
 **PaaS** = **P**latform **a**s **a** **S**ervice /  can also be FaaS = Function as a Service (For Programming)    
 **Iaas** = **I**nfrastructure **a**s **a** **S**ervice  
@@ -80,7 +107,7 @@ Macie = managed data security and data privacy service (uses ML to discover and 
 Ingress = inbound rules  
 Egress = outbound rules  
 
-Impersonation = Impersonating a role or IAM/Identity    
+**Impersonation** = Impersonating a role or IAM/Identity    
 
 Ephemeral = volatile storage  
 Persistent = persistent storage  
