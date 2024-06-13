@@ -1,52 +1,99 @@
 # Here we got a basic Overview:
 
-**CDN** = Content Delivery  
-**NLP** = Natural Learning Processes  
-**IOO** = Input Output Operations per seconds  
-**TCO** = Total cost of Ownership  
-**AMI** = Amazon Machine Image   
-**ACC**= Amazon Cost calculator   
-**VPC** = Virtual Private Cloud  
-**ACL** = Access Controllers   
-**NACL** = Network Access Controllers  
-Amazon **EBS** = Elastic Block Storage  
-Amazon **EFS** = Elastic File Storage  
-**AURI** = All Upfront Reserved Instance   
-**PURI** =  Partial Upfront Reserved Instance   
-**NURI** = No Upfront Payments Reserved Instance   
-**DRP** = Disaster Recovery Plan  
-Scale **out** = Horizontal Scaling  
-Scale **up** = Vertical Scaling  
-Tags = Identify a group of certain Machines  
-**BYOL** = Bring Your Own License model  
-**BYOD** = Bring Your Own Desktop model  
-**CRR** = Cross Region Replication (in S3)  
-**IGW** = Internet Gateway  
-Defense Layer of Security  
-**NAT** =  Network Address Translation  
-**VPN**= Virtual Private Network  
-**RFC 1918** = IP address ranges industry standard  
-**Split-Horizon DNS** = access based on location (inside or outside of VPC)  
-**Sovereign Cloud** = soon in europe for example  
-**ALB** = Application Load Balancer  
-**NLB** = Network Load Balancer  
-**GLB** = Gateway Load balancer  
-**DLS** = Defense Layers of Security  
-**VPC Flow Log** = notes the traffic from unknown networks  
-**PII** = Personal Identification   
-**MITM** = Man In The Middle (attack)  
-**SCM** = Software Control Management  
-**Bastion Servers** (Jump Boxes/Jump Servers) = give access to internal or private network from external network  
-**AAA** = Authentication, Authorization, and Accounting  
-**IPS** = Intrusion Prevention System  
-**MDM** = Mobile Device Management  
-**DMZ** = Demilitarized Zone  
-**LAMP Stack** = Linux Apache MySQL PHP  
-Principle of least privilige  
-**Stateful** = allows the same inbound rules AS outbound rules   
-**DHCP** = Dynamic Host Control Protocol  
-**DAC** = Discretionary Access Control   
-**ETL** = Extract, Transform and Load  
+**AAA** = Authentication, Authorization, and Accounting
+
+**ACC** = Amazon Cost calculator
+
+**ACL** = Access Controllers
+
+**ALB** = Application Load Balancer
+
+**Amazon EBS** = Elastic Block Storage
+
+**Amazon EFS** = Elastic File Storage
+
+**AMI** = Amazon Machine Image
+
+**AURI** = All Upfront Reserved Instance
+
+**Bastion Servers (Jump Boxes/Jump Servers)** = give access to internal or private network from external network
+
+**BYOD** = Bring Your Own Desktop model
+
+**BYOL** = Bring Your Own License model
+
+**CDN** = Content Delivery
+
+**CRR** = Cross Region Replication (in S3)
+
+**DAC** = Discretionary Access Control
+
+Defense Layer of Security
+
+**DHCP** = Dynamic Host Control Protocol
+
+**DLS** = Defense Layers of Security
+
+**DMZ** = Demilitarized Zone
+
+**DRP** = Disaster Recovery Plan
+
+**ETL** = Extract, Transform and Load
+
+**GLB** = Gateway Load balancer
+
+**IGW** = Internet Gateway
+
+**IOO** = Input Output Operations per seconds
+
+**IPS** = Intrusion Prevention System
+
+**LAMP Stack** = Linux Apache MySQL PHP
+
+**MDM** = Mobile Device Management
+
+**MITM** = Man In The Middle (attack)
+
+**NACL** = Network Access Controllers
+
+**NAT** = Network Address Translation
+
+**NLB** = Network Load Balancer
+
+**NLP** = Natural Learning Processes
+
+**NURI** = No Upfront Payments Reserved Instance
+
+**PII** = Personal Identification
+
+Principle of least privilige
+
+**PURI** = Partial Upfront Reserved Instance
+
+**RFC 1918** = IP address ranges industry standard
+
+**Scale out/in** = Horizontal Scaling
+
+**Scale up/down** = Vertical Scaling
+
+**SCM** = Software Control Management
+
+**Sovereign Cloud** = soon in europe for example
+
+**Split-Horizon DNS** = access based on location (inside or outside of VPC)
+
+**Stateful** = allows the same inbound rules AS outbound rules
+
+**Tags** = Identify a group of certain Machines
+
+**TCO** = Total cost of Ownership
+
+**VPC** = Virtual Private Cloud
+
+**VPC Flow Log** = notes the traffic from unknown networks
+
+**VPN** = Virtual Private Network
+  
 Vulnerability  
 Symmetric Encryption:  
  - AES 256  
