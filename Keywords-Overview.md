@@ -103,58 +103,104 @@ Asymmetric Encryption:
   
 
 ### AWS Systems: 
-**Cloud Formation** = Automate Infrastructure/Setup (Template with JSON/YAML)  
-**Cloud Watch** = System Monitoring Service  
-**Systems Manager** = Sys Admin activities  
-**Quick Sight** = Visualize Data/Analytics with Q (generative AI)  
-**Lambda** = running scripts/development  
-**EC 2** = virtual machine  
-**RDS** = Relational Database Service  
-Amazon **Marketplace** = Buying and Selling SaaS  
-**Bedrock** = generative AI  
-**Elastic Beanstock** = automated setting up of environments (is PaaS)  
-**ECS** = **E**lastic **C**ontainer **S**ervice
-ENA = Elastic Network Adapter  
-Amazon  S3 Transfer Acceleration = enables fast, easy and secure file transfer (Serverless)  
-S3 Multipart Upload  
-Amazon Lightsail = lightweight deployment (similar to lambda)  
-Amazon Workspaces = offers desktop environment (linux, windows etc.)  
-IQ = platform to connect AWS customers with experts, freelancers etc. to get support/help  
-Fargate = serverless compute platform for containers  
-Global Accelerator = networking service with high availability, performance, and security  
-Amazon Route 53 = highly available DNS web service   
-Edge Locations = combines cloudfront, global accelerator and route 53 to have minimal latency in every location that the content needs to be delivered to  
-Amazon Lex = Chatbots  
-AWS Cloud Trail = provides tracking of User activity  
-NAT Gateway = automatically scale NAT traffic   
-ENI = Elastic Network Interface  
-VPG = Virtual Private Gateway  
-ALB = Application Load Balancer  
-NLB = Network Load Balancer  
-GLB = Gateway Load balancer  
-Guardrails = safeguards for generative AI (responsible AI)  
-DLM = Data Lifecycle Manager    
-CM = Certificate Manager   
-**Macie** = managed data security and data privacy service (uses ML to discover and protect sensitive data)  
-**Inspector** = automated vulnerability management service  
-**Config** = use to asses, audit, and evaluate the config of AWS resources  
-Patch Manager with AWS Systems Manager  
-**Advisor** = helps you keep your environment safe  
-**GuardDuty** = Provides intelligent threat detection to protect your AWS accounts and workloads  
-**KMS** = Key Management Service  
-**CloudHSM** = cloud based hardware security module  
-**Parameter Store** = Store credentials and so on (is in Systems Manager)  
-**169.254.169.254** = metadata IP  
+**169.254.169.254** = metadata IP
 
-**PaaS** = **P**latform **a**s **a** **S**ervice /  can also be FaaS = Function as a Service (For Programming)    
-**Iaas** = **I**nfrastructure **a**s **a** **S**ervice  
-**Saas** = **S**oftware **a**s **a** **S**ervice  
-**IDaS** = **I**dentity **a**s **a** **S**ervice  
+**Advisor** = helps you keep your environment safe
 
-Ingress = inbound rules  
-Egress = outbound rules  
+**ALB** = Application Load Balancer
 
-**Impersonation** = Impersonating a role or IAM/Identity    
+**Amazon Lex** = Chatbots
 
-Ephemeral = volatile storage  
-Persistent = persistent storage  
+**Amazon Lightsail** = lightweight deployment (similar to lambda)
+
+**Amazon Marketplace** = Buying and Selling SaaS
+
+**Amazon Route 53** = highly available DNS web service
+
+**Amazon S3 Transfer Acceleration** = enables fast, easy and secure file transfer (Serverless)
+
+**Amazon Workspaces** = offers desktop environment (linux, windows etc.)
+
+**AWS Cloud Trail** = provides tracking of User activity
+
+**Bedrock** = generative AI
+
+**Cloud Formation** = Automate Infrastructure/Setup (Template with JSON/YAML)
+
+**Cloud Watch** = System Monitoring Service
+
+**CloudHSM** = cloud based hardware security module
+
+**CM** = Certificate Manager
+
+**Config** = use to asses, audit, and evaluate the config of AWS resources
+
+**DLM** = Data Lifecycle Manager
+
+**EC 2** = virtual machine
+
+**ECS** = Elastic Container Service 
+
+**ENA** = Elastic Network Adapter
+
+**Edge Locations** = combines cloudfront, global accelerator and route 53 to have minimal latency in every location that the content needs to be delivered to
+
+**Egress** = outbound rules
+
+**Elastic Beanstock** = automated setting up of environments (is PaaS)
+
+**ENI** = Elastic Network Interface
+
+**Ephemeral** = volatile storage
+
+**Fargate** = serverless compute platform for containers
+
+**GLB** = Gateway Load balancer
+
+**Global Accelerator** = networking service with high availability, performance, and security
+
+**GuardDuty** = Provides intelligent threat detection to protect your AWS accounts and workloads
+
+**Guardrails** = safeguards for generative AI (responsible AI)
+
+**Iaas** = Infrastructure as a Service
+
+**IDaS** = Identity as a Service
+
+**Impersonation** = Impersonating a role or IAM/Identity
+
+**Ingress** = inbound rules
+
+**Inspector** = automated vulnerability management service
+
+**IQ** = platform to connect AWS customers with experts, freelancers etc. to get support/help
+
+**KMS** = Key Management Service
+
+**Lambda** = running scripts/development
+
+**Macie** = managed data security and data privacy service (uses ML to discover and protect sensitive data)
+
+**NAT Gateway** = automatically scale NAT traffic
+
+**NLB** = Network Load Balancer
+
+**PaaS** = Platform as a Service / can also be FaaS = Function as a Service (For Programming)
+
+**Parameter Store** = Store credentials and so on (is in Systems Manager)
+
+Patch Manager with AWS Systems Manager
+
+**Persistent** = persistent storage
+
+**Quick Sight** = Visualize Data/Analytics with Q (generative AI)
+
+**RDS** = Relational Database Service
+
+S3 Multipart Upload
+
+**Saas** = Software as a Service
+
+**Systems Manager** = Sys Admin activities
+
+**VPG** = Virtual Private Gateway
