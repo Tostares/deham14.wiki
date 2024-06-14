@@ -1,4 +1,3 @@
-```
 ### Here is an Overview:
 
 - **AAA**: Authentication, Authorization, Accounting
@@ -301,4 +300,3 @@
 - **VPC Flow Log**: Notes the traffic from unknown networks
 
 - **VPG**: Virtual Private Gateway
-```
