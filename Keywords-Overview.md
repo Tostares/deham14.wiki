@@ -1,5 +1,5 @@
 ```
-### Here we have an Overview:
+### Here is an Overview:
 
 - **AAA**: Authentication, Authorization, Accounting
 
@@ -19,8 +19,7 @@
 
 - **Bastion Server**: Jump boxes
   - Jump servers
-
-- **Bastion Servers (Jump Boxes/Jump Servers)**: Give access to internal or private network from external network
+  - Gives access to internal or private network from external network
 
 - **Batch Job**:
   - Scheduled program
@@ -32,13 +31,9 @@
   - Existing/working repository/system: Blue
   - New/in-development repository/system: Green
 
-- **BYOD**: Bring Your Own Desktop
-
 - **BYOD**: Bring Your Own Desktop model
 
 - **BYOL**: Bring Your Own License model
-
-- **BYOL**: Bring Your Own License
 
 - **CCTV**: Closed-circuit television
 
