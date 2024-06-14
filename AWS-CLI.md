@@ -33,14 +33,14 @@
 
 ```
 terraform -version
-terraform init 								# make actual repo terraform ready
-terraform plan   							# shows plan
-terraform plan -out=plan.out  				# saves output in plan.out
-terraform validate   						# validates configuration
+terraform init 					# make actual repo terraform ready
+terraform plan   				# shows plan
+terraform plan -out=plan.out  			# saves output in plan.out
+terraform validate   				# validates configuration
 terraform show -json plan.out > plan.json	# converts plan.out to plan.json (to check in visualizer)
-terraform graph   							# shows short overview of the plan`
-terraform apply   							# applies changes to AWS via terraform
-terraform apply -auto-approve   			# same as before without confirmation-prompt
+terraform graph   				# shows short overview of the plan`
+terraform apply   				# applies changes to AWS via terraform
+terraform apply -auto-approve   		# same as before without confirmation-prompt
 terraform apply -auto-approve "plan.out"   	# same with plan from plan.out (if it gets too long)
 ```
 [Terraform Plan-Visualizer](https://hieven.github.io/terraform-visual/)
