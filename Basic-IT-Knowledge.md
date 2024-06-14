@@ -2,6 +2,8 @@
 
 Welcome to the Basic IT Knowledge wiki. Here you will find fundamental information on various IT topics.
 
+!!!This is AI Generated!!!
+
 ## Contents
 1. [Hardware](hardware)
 2. [Software](software)
