@@ -69,6 +69,14 @@
   - After changing a file it has to be reuploaded
   - Can host static web server without the need of EC2
   - Scalable, durable (11 9s)
+  - Versioning possible (even deleted Objects are retrievable)
+  - S3 Lifecycle
+    - create rules to move files to different storage types automatically
+    - alternative to lifecycle: Intelligent Tiering will check for file access automatically
+  - Events like uploading a file can trigger a lambda function
+  - transfer acceleration possible
+
+
 
   - **Storage classes**
     - Standard
@@ -88,8 +96,8 @@
       - Low-cost
       - High-latency (few minutes to hours)
       - options
-        -  Glacier Instant Retrieval
-			  -  Glacier Flexible Retrievel
+        - Glacier Instant Retrieval
+        - Glacier Flexible Retrievel
         - S3 Glacier Deep Archive
           - Frozen data
           - Secure, durable
@@ -114,7 +122,7 @@
 - **S3 Express Zone**
   - Single-digit millisecond latency
 
-- **Pricing**
+- **Storage Pricing**
   - Transfer in is free
   - Transfer out costs
   - Consider storage class types, amount of storage, number of requests, amount of data transfer
