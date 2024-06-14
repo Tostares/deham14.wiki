@@ -1,9 +1,9 @@
 
-[Dominics Terrafor Instructions](https://sites.google.com/view/dominicsingaraj/technology/terraform)
+[Dominics Terraform Instructions](https://sites.google.com/view/dominicsingaraj/technology/terraform)
 
 # How to Set it up with CLI
 
- - create terraform account using GitHub Account (SSO)
+- create terraform account using GitHub Account (SSO)
 - create Organization in terraform
 - create Workspace than choose CLI
 
