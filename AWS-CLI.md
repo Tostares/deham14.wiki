@@ -1,4 +1,4 @@
-# Connecting AWS Account to AWS CLI
+### Connecting AWS Account to AWS CLI
 
 get the Access Keys (in our case from the Sandbox)
 
@@ -32,7 +32,7 @@ if no error shows it works.
 
 
 
-# Getting Information via CLI
+### Getting Information via CLI
 
 Basically just AWS ec2 describe-"what you need"
 
@@ -45,7 +45,7 @@ Basically just AWS ec2 describe-"what you need"
 
 
 
-# Creating EC2 Machine
+### Creating EC2 Machine
 
 format option 1:
 
@@ -67,7 +67,7 @@ aws ec2 run-instances \
 
 
 
-# EC2 - Start/Stop/Reboot
+## EC2 - Start/Stop/Reboot
 
 Starting
 `aws ec2 start-instances --instance-ids`
@@ -79,7 +79,7 @@ Rebooting
 `aws ec2 reboot-instances --instance-ids`
 
 
-# Creating a VPC with subnets
+### Creating a VPC with subnets
 
 
 1. Create a VPC
@@ -153,8 +153,66 @@ Hello From Your Web Server!
 ' > /var/www/html/index.html
 ```
 
+### AWS S3 Commands
 
-# Uploading Big Files
+## Bucket Operations
+
+Create a new bucket
+`aws s3 mb s3://<uniquebucketname> --region <region>`
+
+## File Operations
+
+Copy a file or directory to S3
+`aws s3 cp <source> <destination>`
+
+Sync contents of two directories
+`aws s3 sync <source> <destination>`
+- Syncs two directories. Changes will be updated
+
+
+## Listing Buckets and Objects
+
+List all buckets
+`aws s3 ls`
+
+List objects in a bucket (with human-readable size info)
+`aws s3 ls <bucketname/directory/file> --human-readable --summarize`
+
+
+## Object Operations
+
+Upload an object to S3
+`aws s3api put-object --bucket <bucketname> --key <keyname> --body <localfile>`
+
+Download an object from S3
+`aws s3api get-object --bucket <bucketname> --key <keyname> <localfile>`
+
+Delete an object from S3
+`aws s3api delete-object --bucket <bucketname> --key <keyname>`
+
+Set ACL for an object to public-read
+`aws s3api put-object-acl --bucket <bucketname> --key <keyname> --acl public-read`
+
+
+## Additional Operations
+
+Create a bucket in a specified region
+`aws s3api create-bucket --bucket <bucketname> --region <region> --create-bucket-configuration LocationConstraint=<region>`
+
+Set bucket to serve a static website (with index.html as index document)
+`aws s3 website s3://<bucketname>/ --index-document index.html`
+
+Copy local files to S3 bucket and set ACL to public-read
+`aws s3 cp <localdir> s3://<bucketname>/ --recursive --acl public-read`
+
+Check if files were copied successfully
+`aws s3 ls <bucketname>`
+
+Generate a time-limited pre-signed URL (with necessary credentials)
+`aws s3 presign s3://<bucketname>/<objectkey> --expires-in <seconds> --no-sign-request`
+
+
+## Uploading Big Files
 
 `aws s3 cp large_test_file s3://DOC-EXAMPLE-BUCKET/ --metadata md5="examplemd5value1234/4Q"`
 
