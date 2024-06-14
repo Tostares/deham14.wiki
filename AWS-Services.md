@@ -1,58 +1,335 @@
-VPC
-- Virtual Private Cloud
-- isolated Network Service
-- main Network Environment
-  - including Subnets, Route Tables, Internet Gateways, VPN, NAT Gateway, NACL, Instances, Security Groups
+## AWS Services
 
-EC2
-- Elastic Compute Cloud
-- Virtual Machine
-- scalable, durable, highly available
+### Compute
 
+- **EC2**
+  - Elastic Compute Cloud
+  - Virtual Machine
+  - scalable, durable, highly available
+  - root Volume = EBS
 
-S3
-- Simple Storage Service
-  - for applications and data
-- object storage
-- for hosting static website
-- scalable, durable (11 9s (99.99999999999%)
-- different storage classes
-  - standard
-  - Intelligent tiering
-    - designed to optimize costs
-    - works with two storages | moves unaccessed data to less frequently accessed data after 30 days
-  - Standard IA
-    - IA = infrequent access
-    - high durability, low throughput/latency
-    - for data that is accessed less frequently but requires rapid access when needed
-    - lower costs
-  - One-Zone IA
-    - like Standard AI but only in one AZ
-  - Glacier
-    - frozen data
-    - secure, durable
-    - low cost
-    - high latency
-  - Glacier Deep Archive
-    - frozen data
-    - secure, durable
-    - even lower cost
-    - very high latency
-    - suitable for access once or twice a year (used in finances/storing data for a long time)
+- **Lightsail**
+  - Virtual Machine
+  - More cost effective compared to EC2
 
-EBS
-- Elastic Block Store
-  - block storage for use with EC2
-  - expansive
-  - faster than object storage
+- **Elastic Beanstalk**
+  - For PaaS use
+  - For web applications and services
+    - Java, .NET, PHP, Node.js, Python, Ruby, Go, and Docker
 
-RDB
-- Relational Database
+- **Lambda**
+  - Serverless compute solution
+  - Supports Java, Go, PowerShell, Node.js, C#, Python, or Ruby
+  - PaaS & Function as a Service
+  - Executes code without the need of software
+  - Event-driven -> triggerable by other services
+  - Runs Cloud9 in background
+  - Possible to just run a program
+  - No storage or infrastructure needed
+  - Typically stateless
 
-Cloud Watch
-- for monitoring
+- **X-Ray**
+  - Analyze and debug serverless applications
+  - e.g. in Lambda
 
-Route 53
-- DNS (Domain Name Service)
+- **Fargate**
+  - Serverless compute platform for containers
 
+- **ECS**
+  - Elastic Container Service
+  - E.g. for Docker containers
 
+- **ECR**
+  - Elastic Container Registry
+
+- **EKS**
+  - Elastic Kubernetes Service
+
+- **AWS Batch**
+  - Runs batch jobs at any scale
+
+- **Elastic Beanstalk**
+  - PaaS
+  - Deploy and Manage Applications
+
+- **Step Functions**
+  - Visualization tool for developers
+  - Visualize workflow / to do steps and code
+
+### Storage
+
+- **S3**
+  - Simple Storage Service
+  - 99.999999999% durable
+  - Seamlessly scalable
+  - Data is stored as objects in buckets
+  - No server necessary
+  - Gets copied to 3 AZs with 2 copies on different datacenters
+  - Single file can have up to 5 TB size
+  - After changing a file it has to be reuploaded
+  - Can host static web server without the need of EC2
+  - Scalable, durable (11 9s)
+
+  - **Storage classes**
+    - Standard
+    - Intelligent-Tiering
+      - Moves unaccessed data after 30 days to a less frequently accessed tier
+    - Standard-IA
+      - IA = Infrequent Access
+      - Low cost meets high performance
+      - For data accessed less frequently
+      - High throughput, low latency
+    - One-Zone-IA
+      - Like Standard-IA
+      - Data only in one AZ but still copied between datacenters
+    - S3 Glacier
+      - Frozen data
+      - Secure, durable
+      - Low-cost
+      - High-latency (few minutes to hours)
+      - options
+        -  Glacier Instant Retrieval
+			  -  Glacier Flexible Retrievel
+        - S3 Glacier Deep Archive
+          - Frozen data
+          - Secure, durable
+          - Even lower costs
+          - Access once or twice a year
+          - Very high latency
+
+- **EBS**
+  - Elastic Block Store
+  - Expansive
+  - Storage is saved in predefined blocks
+  - Predefined in size
+  - Only the used block gets refreshed -> faster
+  - Faster than Object Storage
+  - Default EC2 storage
+
+- **EFS**
+  - Elastic File System
+  - Shared drive
+  - Like NAS -> mountable to EC2
+
+- **S3 Express Zone**
+  - Single-digit millisecond latency
+
+- **Pricing**
+  - Transfer in is free
+  - Transfer out costs
+  - Consider storage class types, amount of storage, number of requests, amount of data transfer
+
+### Management and Governance
+
+- **CLI** - Command Line Interface
+
+- **Management Console**
+  - Main dashboard
+  - Managing AWS services via GUI in browser
+
+- **SSM Systems Manager**
+  - Manage connected AWS accounts and policies
+  - Maintain resources
+  - Can connect to machines directly
+    - No SSH or IAM role necessary for machine
+  - Patch manager - to automate patching
+  - Run commands on multiple machines
+  - SSM Agent is necessary on system to maintain
+  - IAM Role for SSM Use necessary
+
+- **Config**
+  - Assess, audit, evaluate configurations of AWS resources
+
+- **Cloudwatch**
+  - Resource monitoring and logging
+  - Metrics, logs (via Cloudtrail), alarms
+
+- **CloudTrail**
+  - Governance, compliance, operational auditing
+  - Monitoring of user/account activity and API usage
+
+- **CloudFormation**
+  - Easier creation for infrastructure / multiple resources
+
+- **AWS Well-Architected Framework & Tool**
+  - Best practices for all areas in AWS
+
+- **Auto-Scaling**
+
+- **Trusted Advisor**
+  - Service to monitor and advise regarding resource usage
+  - Uses Well-Architected Framework
+
+- **Organizations**
+  - Manage multiple accounts
+  - Apply policies
+  - Root account = management account
+    - Responsible for payment
+  - Organizational units -> category e.g. "Sales"
+    - Accounts inside units
+
+- **Quota**
+  - Shows limitations and quotas of services
+
+- **Quicksight**
+  - Business intelligence service
+
+- **Amazon Chime**
+  - Communication service like Google Meet
+
+- **Directory Service**
+  - Helps migrate directory services to cloud (like Active Directory)
+
+- **Connect**
+
+- **WorkMail**
+
+- **SNS** - Simple Notification Service
+  - Get email or SMS notifications on specified events
+
+- **SQS** - Simple Queue Service
+  - Queues messages for microservices, OSes, serverless Apps
+
+### Networking
+
+- **VPC**
+  - Virtual Private Network
+  - Isolated network service
+  - Scalable, durable, highly available
+  - main Network Environment
+    - including Subnets, Route Tables, Internet Gateways, VPN, NAT Gateway, NACL, Instances, Security Groups
+  - "Flow Logs" - captures network traffic (in/out)
+    - Sendable to Cloudwatch/S3/Data Firehose
+
+- **Route 53**
+  - DNS
+    - Domain Name Service
+    - Domain registration
+    - Lets you route multiple resources to one domain
+    - Different routing types
+      - Simple routing
+      - Failover
+      - Geolocation Routing
+      - Weighted routing
+      - IP-based routing
+      - Latency routing
+    - Route 53 HealthCheck
+      - Checks if a webserver is reachable
+
+- **CloudFront**
+  - CDN Service
+    - Content Delivery Network
+  - Speeds up distribution of static and dynamic websites
+    - HTML, CSS, JS, image files
+  - Worldwide network using edge locations
+    - Content is cached in closest edge location based on request IP location
+  - More than 600 Edge Locations worldwide
+    - Also called POP, Points of Presence
+  - Not free
+    - Data transfer between CloudFront and other AWS services free
+    - Cost factors: traffic, depending on location; requests; outgoing data transfer
+  - Geo-restrictions possible
+  - Lambda@Edge - run code closer to app / reduce latency
+  - Included
+    - Blue/green deployment
+    - Real-time metrics and logging
+
+- **Global Accelerator**
+  - Helps make services globally accessible
+
+### Security
+
+- **IAM**
+  - Identity and Access Management
+  - IDaaS -> Identity as a Service
+  - Global & free
+
+- **Inspector**
+  - Checks whole infrastructure for vulnerabilities
+  - Not usable with all OSs
+  - Practical when too many resources exist for checking manually
+
+- **Cogito**
+
+- **Shield**
+  - DDoS protection (attack to overwhelm the servers)
+
+- **Artifact**
+  - Access to AWS & ISV (third-party) security and compliance reports
+
+- **KMS**
+  - Key Management Service
+  - Managed by AWS or oneself
+  - Stores keys or can connect to CloudHSM
+
+- **CloudHSM**
+  - Cloud-based hardware security module
+  - Create and manage keys
+    - FIPS-140-2 standard
+    - Can be required legally
+  - Fully managed
+
+- **Macie**
+  - Data security and data privacy service using machine learning
+  - For sensitive data in S3
+  - Checks S3 bucket for specific sensitive information visible
+  - Automated sensitive data discovery
+
+- **GuardDuty**
+  - Intelligent threat detection for accounts & workloads
+
+- **ACM**
+  - Certificate Manager
+  - SSL/TLS certificate
+  - AES256 encryption method
+
+- **VPC Flow Log**
+  - Logs / monitors traffic
+  - Diagnoses security rules
+  - Determines the direction of traffic to and from network
+
+- **WAF**
+  - Web Application Firewall
+
+- **Security Hub**
+
+### Infrastructure / Migration
+
+- **AWS Snowmobile**
+  - Truck brings exabyte-scale storage to the company
+  - Easy/fast transfer of big data migration to cloud
+  - Outdated now
+  - Now you get a direct connection (without ISP) to the data server
+    - Still with implemented security
+
+- **Outpost AWS**
+  - Using AWS on-premises
+  - AWS sends you the necessary infrastructure
+  - Get a rack on-premises
+  - Possible to use hybrid solutions with Direct Connect or VPN
+
+### Database
+
+- **RDS**
+  - Relational Database Service
+  - AWS supports certain database engines
+    - Might be used as DaaS
+      - Oracle, MySQL, ...
+
+- **DynamoDB**
+  - NoSQL Database
+  - Not relational
+
+- **Redshift**
+
+- **Aurora**
+
+- **EMR**
+  - Elastic MapReduce
+  - Managed cluster platform
+  - Simplifies running big data frameworks
+
+### AI
+
+- **SageMaker**
+  - AWS machine learning software
