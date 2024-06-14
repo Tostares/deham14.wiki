@@ -1,4 +1,4 @@
-### Connecting AWS Account to AWS CLI
+# Connecting AWS Account to AWS CLI
 
 get the Access Keys (in our case from the Sandbox)
 
@@ -31,8 +31,9 @@ if no error shows it works.
 
 
 
+# EC2 Commands
 
-### Getting Information via CLI
+## Getting Information via CLI
 
 Basically just AWS ec2 describe-"what you need"
 
@@ -43,9 +44,7 @@ Basically just AWS ec2 describe-"what you need"
 `aws ec2 describe-key-pairs`
 
 
-
-
-### Creating EC2 Machine
+## Creating EC2 Machine
 
 format option 1:
 
@@ -79,7 +78,7 @@ Rebooting
 `aws ec2 reboot-instances --instance-ids`
 
 
-### Creating a VPC with subnets
+# Creating a VPC with subnets, IGW, Route-Tables
 
 
 1. Create a VPC
@@ -153,14 +152,14 @@ Hello From Your Web Server!
 ' > /var/www/html/index.html
 ```
 
-### AWS S3 Commands
+# AWS S3 Commands
 
-## Bucket Operations
+# Bucket Operations
 
 Create a new bucket
 `aws s3 mb s3://<uniquebucketname> --region <region>`
 
-## File Operations
+# File Operations
 
 Copy a file or directory to S3
 `aws s3 cp <source> <destination>`
@@ -170,7 +169,7 @@ Sync contents of two directories
 - Syncs two directories. Changes will be updated
 
 
-## Listing Buckets and Objects
+# Listing Buckets and Objects
 
 List all buckets
 `aws s3 ls`
@@ -179,7 +178,7 @@ List objects in a bucket (with human-readable size info)
 `aws s3 ls <bucketname/directory/file> --human-readable --summarize`
 
 
-## Object Operations
+# Object Operations
 
 Upload an object to S3
 `aws s3api put-object --bucket <bucketname> --key <keyname> --body <localfile>`
@@ -194,7 +193,7 @@ Set ACL for an object to public-read
 `aws s3api put-object-acl --bucket <bucketname> --key <keyname> --acl public-read`
 
 
-## Additional Operations
+# Additional Operations
 
 Create a bucket in a specified region
 `aws s3api create-bucket --bucket <bucketname> --region <region> --create-bucket-configuration LocationConstraint=<region>`
@@ -212,10 +211,9 @@ Generate a time-limited pre-signed URL (with necessary credentials)
 `aws s3 presign s3://<bucketname>/<objectkey> --expires-in <seconds> --no-sign-request`
 
 
-## Uploading Big Files
+# [Uploading Big Files](https://repost.aws/knowledge-center/s3-multipart-upload-cli)
 
 `aws s3 cp large_test_file s3://DOC-EXAMPLE-BUCKET/ --metadata md5="examplemd5value1234/4Q"`
 
 `aws s3api create-multipart-upload --bucket DOC-EXAMPLE-BUCKET --key large_test_file`
 
-https://repost.aws/knowledge-center/s3-multipart-upload-cli
