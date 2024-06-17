@@ -1,4 +1,4 @@
-## AWS Services
+## AWS Info
 
 ### Compute
 
@@ -343,7 +343,9 @@
   - AWS machine learning software
 
 
-### Pricing/Costs
+
+
+## Pricing/Costs
 
 | Service                     | Description                                                                                  | Key Features                                                            | Use Cases                                           |
 |-----------------------------|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|-----------------------------------------------------|
@@ -356,3 +358,34 @@
 | **AWS Pricing Calculator**  | Allows estimating the cost of AWS services based on expected usage.                         | Custom pricing estimates, service cost breakdowns, savings plans, TCO calculator | Cost estimation, financial planning                 |
 | **AWS Service Catalog**     | Enables organizations to create and manage catalogs of IT services that are approved for use on AWS. | Service management, cost control, compliance                             | Service catalog management, cost governance         |
 | **AWS Cost Anomaly Detection** | Uses machine learning to detect anomalous spend patterns on your AWS account.               | Anomaly alerts, root cause analysis                                      | Fraud detection, cost monitoring                     |
+
+
+
+
+## Support Plans
+
+| Feature                      | Basic                | Developer           | Business             | Enterprise            |
+|------------------------------|----------------------|---------------------|----------------------|-----------------------|
+| Cost                         | Free                 | $29/month           | Greater of $100 or 10% of monthly AWS usage | Greater of $15,000 or 10% of monthly AWS usage |
+| 24x7 Access to Cloud Support Engineers | No | Business Hours via Email | Yes | Yes |
+| Response Time                | General guidance: 24 hours | General guidance: 24 hours | < 1 hour for urgent issues | < 15 minutes for critical issues |
+| Personalized Support         | No                   | No                  | Yes                  | Yes                   |
+| Support API                  | No                   | No                  | Yes                  | Yes                   |
+| Trusted Advisor              | Basic Checks         | Basic Checks        | Full Set of Checks   | Full Set of Checks    |
+| Technical Account Manager    | No                   | No                  | No                   | Yes                   |
+| Architecture Support         | No                   | General Guidance    | Contextual Guidance  | Consultative Review   |
+| Training                     | Self-paced labs      | Self-paced labs     | Self-paced labs + 7 core services | Self-paced labs + All services   |
+| Case Severity / Response Time | N/A                 | General: 24 hours   | Urgent: < 1 hour     | Critical: < 15 minutes |
+
+### Descriptions of Key Features
+
+- **Cost**: Monthly cost of the support plan.
+- **24x7 Access to Cloud Support Engineers**: Availability of AWS support engineers.
+- **Response Time**: Time taken to respond to issues based on severity.
+- **Personalized Support**: Availability of support tailored to your specific use cases.
+- **Support API**: Programmatic access to support cases and Trusted Advisor checks.
+- **Trusted Advisor**: Access to best practices (basic or full set of checks).
+- **Technical Account Manager (TAM)**: A dedicated account manager for proactive guidance.
+- **Architecture Support**: Level of support for architectural guidance.
+- **Training**: Access to training and self-paced labs.
+- **Case Severity / Response Time**: Specific response times based on case severity (e.g., critical issues).
