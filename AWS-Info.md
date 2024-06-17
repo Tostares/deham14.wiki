@@ -389,3 +389,44 @@
 - **Architecture Support**: Level of support for architectural guidance.
 - **Training**: Access to training and self-paced labs.
 - **Case Severity / Response Time**: Specific response times based on case severity (e.g., critical issues).
+
+
+## Disaster Recovery Strategies
+
+![image](https://github.com/Tostares/deham14/assets/92633613/4624fb88-29c6-4780-bcc2-654ff0f7daa7)
+
+
+- **Backup and Restore**
+  - Store backups in AWS storage services (e.g., Amazon S3, Amazon S3 Glacier).
+  - Use AWS Backup for centralized backup management.
+  - Restore data and systems from backups in case of failure.
+
+- **Pilot Light**
+  - Maintain a minimal version of your environment always running in the cloud.
+  - Keep critical core elements of your system (e.g., databases, core applications) up and running.
+  - Use AWS Auto Scaling to quickly provision additional resources in case of disaster.
+
+- **Warm Standby**
+  - Run a scaled-down version of a fully functional environment.
+  - Keep critical systems running at reduced capacity.
+  - Quickly scale up to handle production load using AWS Auto Scaling and Elastic Load Balancing.
+
+- **Multi-Site (Active-Active)**
+  - Run full-capacity environments in two or more locations.
+  - Distribute traffic across multiple sites using Amazon Route 53 for DNS routing.
+  - Ensure high availability and load balancing with AWS services.
+
+- **Automated and Orchestrated Recovery**
+  - Use AWS CloudFormation and AWS Elastic Beanstalk to automate recovery processes.
+  - Implement infrastructure as code for consistent and repeatable deployments.
+  - Leverage AWS Systems Manager for automated configuration and management.
+
+- **Hybrid Cloud**
+  - Integrate on-premises infrastructure with AWS.
+  - Use AWS Storage Gateway and AWS Direct Connect for seamless connectivity.
+  - Implement data replication and backup strategies between on-premises and AWS environments.
+
+- **Geographic Redundancy**
+  - Deploy applications across multiple AWS regions.
+  - Use Amazon Route 53 for global DNS load balancing and failover.
+  - Ensure data replication and synchronization across regions using AWS services like Amazon RDS and Amazon DynamoDB Global Tables.
