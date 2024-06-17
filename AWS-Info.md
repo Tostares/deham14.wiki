@@ -1,4 +1,4 @@
-## AWS Info
+## AWS Services
 
 ### Compute
 
