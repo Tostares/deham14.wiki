@@ -364,18 +364,22 @@
 
 ## Support Plans
 
-| Feature                      | Basic                | Developer           | Business             | Enterprise            |
-|------------------------------|----------------------|---------------------|----------------------|-----------------------|
-| Cost                         | Free                 | $29/month           | Greater of $100 or 10% of monthly AWS usage | Greater of $15,000 or 10% of monthly AWS usage |
-| 24x7 Access to Cloud Support Engineers | No | Business Hours via Email | Yes | Yes |
-| Response Time                | General guidance: 24 hours | General guidance: 24 hours | < 1 hour for urgent issues | < 15 minutes for critical issues |
-| Personalized Support         | No                   | No                  | Yes                  | Yes                   |
-| Support API                  | No                   | No                  | Yes                  | Yes                   |
-| Trusted Advisor              | Basic Checks         | Basic Checks        | Full Set of Checks   | Full Set of Checks    |
-| Technical Account Manager    | No                   | No                  | No                   | Yes                   |
-| Architecture Support         | No                   | General Guidance    | Contextual Guidance  | Consultative Review   |
-| Training                     | Self-paced labs      | Self-paced labs     | Self-paced labs + 7 core services | Self-paced labs + All services   |
-| Case Severity / Response Time | N/A                 | General: 24 hours   | Urgent: < 1 hour     | Critical: < 15 minutes |
+
+![Screenshot 2024-06-18 at 09 48 57](https://github.com/Tostares/deham14/assets/92633613/3023ae13-6ae6-48ed-a957-664169ac91ce)
+
+
+| Feature                      | Basic                | Developer           | Business             | Enterprise On-Ramp    | Enterprise            |
+|------------------------------|----------------------|---------------------|----------------------|-----------------------|-----------------------|
+| Cost                         | Free                 | $29/month           | Greater of $100 or 10% of monthly AWS usage | Greater of $5,500 or 10% of monthly AWS usage | Greater of $15,000 or 10% of monthly AWS usage |
+| 24x7 Access to Cloud Support Engineers | No | Business Hours via Email | Yes | Yes | Yes |
+| Response Time                | General guidance: 24 hours | General guidance: 24 hours | < 1 hour for urgent issues | < 30 minutes for urgent issues | < 15 minutes for critical issues |
+| Personalized Support         | No                   | No                  | Yes                  | Yes                   | Yes                   |
+| Support API                  | No                   | No                  | Yes                  | Yes                   | Yes                   |
+| Trusted Advisor              | Basic Checks         | Basic Checks        | Full Set of Checks   | Full Set of Checks    | Full Set of Checks    |
+| Technical Account Manager    | No                   | No                  | No                   | No                    | Yes                   |
+| Architecture Support         | No                   | General Guidance    | Contextual Guidance  | Consultative Review   | Consultative Review   |
+| Training                     | Self-paced labs      | Self-paced labs     | Self-paced labs + 7 core services | Self-paced labs + 15 core services | Self-paced labs + All services   |
+| Case Severity / Response Time | N/A                 | General: 24 hours   | Urgent: < 1 hour     | Urgent: < 30 minutes  | Critical: < 15 minutes |
 
 ### Descriptions of Key Features
 
@@ -392,6 +396,7 @@
 
 
 ## Disaster Recovery Strategies
+
 
 ![image](https://github.com/Tostares/deham14/assets/92633613/4624fb88-29c6-4780-bcc2-654ff0f7daa7)
 
