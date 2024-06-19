@@ -13,6 +13,166 @@ Welcome to the Basic IT Knowledge wiki. Here you will find fundamental informati
 6. [Cloud Computing](cloud-computing)
 
 
+# Hardware
+
+## Overview
+Computer hardware refers to the physical components that make up a computer system. These components interact with software to perform a wide range of functions, from basic operations to complex processing tasks. This wiki provides an overview of the main hardware components and their functions.
+
+---
+
+## Table of Contents
+
+1. **Central Processing Unit (CPU)**
+2. **Motherboard**
+3. **Memory (RAM)**
+4. **Storage Devices**
+    - Hard Disk Drive (HDD)
+    - Solid State Drive (SSD)
+5. **Power Supply Unit (PSU)**
+6. **Graphics Processing Unit (GPU)**
+7. **Peripheral Devices**
+    - Input Devices
+    - Output Devices
+8. **Cooling Systems**
+9. **Network Components**
+    - Network Interface Card (NIC)
+    - Modem
+    - Router
+10. **Expansion Cards**
+
+---
+
+## 1. Central Processing Unit (CPU)
+The CPU, often referred to as the brain of the computer, performs calculations and executes instructions. It consists of cores, each capable of performing tasks independently.
+
+- **Components:**
+    - **ALU (Arithmetic Logic Unit):** Performs arithmetic and logical operations.
+    - **Control Unit:** Directs operations of the processor.
+    - **Cache:** Small, fast memory for quick data access.
+
+- **Popular Brands:**
+    - Intel
+    - AMD
+
+---
+
+## 2. Motherboard
+The motherboard is the main circuit board, housing the CPU, memory, and other essential components. It provides connectors for other peripherals.
+
+- **Key Components:**
+    - **Chipset:** Manages data flow between the CPU, memory, and peripherals.
+    - **BIOS/UEFI:** Firmware for booting up the system and managing data between the operating system and hardware.
+    - **Slots and Ports:** PCIe slots, RAM slots, USB ports, etc.
+
+---
+
+## 3. Memory (RAM)
+Random Access Memory (RAM) is volatile memory used by the CPU to store data temporarily for quick access. More RAM improves multitasking and overall performance.
+
+- **Types:**
+    - **DDR (Double Data Rate):** DDR3, DDR4, DDR5
+    - **SRAM (Static RAM):** Faster, used in caches.
+
+---
+
+## 4. Storage Devices
+
+### Hard Disk Drive (HDD)
+HDDs are traditional storage devices using spinning disks and magnetic storage. They offer large storage capacities at a lower cost.
+
+- **Components:**
+    - **Platters:** Disks where data is stored.
+    - **Read/Write Head:** Reads and writes data on platters.
+
+### Solid State Drive (SSD)
+SSDs use flash memory to store data, offering faster read/write speeds compared to HDDs. They have no moving parts, making them more durable.
+
+- **Types:**
+    - **SATA SSD:** Uses SATA interface, common and affordable.
+    - **NVMe SSD:** Uses PCIe interface, much faster.
+
+---
+
+## 5. Power Supply Unit (PSU)
+The PSU converts electrical power from an outlet into usable power for the computer's internal components. It ensures that each component receives the correct voltage and current.
+
+- **Ratings:**
+    - **Wattage:** Total power output capacity.
+    - **Efficiency:** 80 PLUS rating system (Bronze, Silver, Gold, Platinum, Titanium).
+
+---
+
+## 6. Graphics Processing Unit (GPU)
+GPUs handle rendering of images, video, and animations. They are crucial for gaming, video editing, and complex computations.
+
+- **Types:**
+    - **Integrated GPU:** Built into the CPU, suitable for basic tasks.
+    - **Dedicated GPU:** Separate card with its own memory, for high-performance tasks.
+
+- **Popular Brands:**
+    - NVIDIA
+    - AMD
+
+---
+
+## 7. Peripheral Devices
+
+### Input Devices
+Devices used to input data into the computer.
+
+- **Examples:**
+    - Keyboard
+    - Mouse
+    - Scanner
+
+### Output Devices
+Devices used to output data from the computer.
+
+- **Examples:**
+    - Monitor
+    - Printer
+    - Speakers
+
+---
+
+## 8. Cooling Systems
+Cooling systems prevent overheating of components, ensuring stable performance and longevity.
+
+- **Types:**
+    - **Air Cooling:** Fans and heat sinks.
+    - **Liquid Cooling:** Uses liquid to dissipate heat.
+
+---
+
+## 9. Network Components
+
+### Network Interface Card (NIC)
+A NIC allows a computer to connect to a network, enabling communication with other devices.
+
+- **Types:**
+    - Ethernet NIC
+    - Wireless NIC
+
+### Modem
+A modem modulates and demodulates signals for data transmission over phone lines or cable systems, connecting to the internet.
+
+### Router
+A router directs data between devices on a network and manages traffic to ensure data reaches its destination.
+
+---
+
+## 10. Expansion Cards
+Expansion cards enhance the capabilities of a computer, adding functionalities not provided by the motherboard.
+
+- **Examples:**
+    - Sound Card
+    - Network Card
+    - USB Expansion Card
+
+---
+
+
+
 # Software
 
 ## Types of Software
