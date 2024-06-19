@@ -142,35 +142,146 @@ Expansion cards enhance the capabilities of a computer, adding functionalities n
 
 ---
 
-
-
 # Software
 
-## Types of Software
-- **Operating Systems (OS)**
-  - Manages hardware and software resources
-  - Examples: Windows, macOS, Linux
-- **Application Software**
-  - Performs specific tasks for users
-  - Examples: Microsoft Office, Adobe Photoshop
-- **System Software**
-  - Helps run the computer hardware and application software
-  - Examples: Device drivers, utilities
+## Overview
+Computer software refers to the set of instructions and data that direct a computer to perform specific tasks. Unlike hardware, which refers to the physical components of a computer, software is intangible and operates within the hardware framework. This wiki provides an overview of the main types of software and their functions.
 
-## Software Development
-- **Programming Languages**
-  - Examples: Python, Java, C++
-- **Development Tools**
-  - IDEs (Integrated Development Environments): Visual Studio, Eclipse
-  - Version Control: Git, GitHub
+---
 
-## Installation and Maintenance
-- **Installation**
-  - Process of setting up software
-  - Can be done via downloaded files or installation media
-- **Updates**
-  - Regular updates for security and functionality
-  - Can be automatic or manual
+## 1. System Software
+System software manages and controls the hardware components, providing a platform for running application software.
+
+### Operating System (OS)
+The OS is the core software that manages hardware, software resources, and provides common services for computer programs.
+
+- **Functions:**
+    - **Process Management:** Managing the execution of processes.
+    - **Memory Management:** Handling allocation and deallocation of memory.
+    - **File System Management:** Managing files and directories.
+
+- **Examples:**
+    - Microsoft Windows
+    - macOS
+    - Linux
+    - Android
+    - iOS
+
+### Device Drivers
+Device drivers are specialized programs that allow the operating system to communicate with hardware devices.
+
+- **Examples:**
+    - Printer driver
+    - Graphics driver
+    - Network adapter driver
+
+### Utilities
+Utilities are system management tools that perform maintenance tasks.
+
+- **Examples:**
+    - Antivirus software
+    - Disk cleanup tools
+    - Backup software
+
+---
+
+## 2. Application Software
+Application software enables users to perform specific tasks or applications.
+
+### Productivity Software
+Productivity software helps users create documents, presentations, spreadsheets, and manage databases.
+
+- **Examples:**
+    - Microsoft Office Suite (Word, Excel, PowerPoint)
+    - Google Workspace (Docs, Sheets, Slides)
+    - LibreOffice
+
+### Media Software
+Media software allows users to create, edit, and manage multimedia content.
+
+- **Examples:**
+    - Adobe Photoshop
+    - VLC Media Player
+    - iTunes
+
+### Internet Software
+Internet software facilitates online activities such as browsing, email, and file transfers.
+
+- **Examples:**
+    - Web browsers (Google Chrome, Mozilla Firefox)
+    - Email clients (Microsoft Outlook, Thunderbird)
+    - FTP clients (FileZilla)
+
+---
+
+## 3. Programming Software
+Programming software provides tools to develop, debug, and maintain software applications.
+
+### Compilers
+Compilers translate source code written in a high-level programming language into machine code.
+
+- **Examples:**
+    - GCC (GNU Compiler Collection)
+    - Microsoft Visual C++
+
+### Debuggers
+Debuggers help developers test and debug their code by running it in a controlled environment.
+
+- **Examples:**
+    - GDB (GNU Debugger)
+    - LLDB (LLVM Debugger)
+
+### Integrated Development Environments (IDEs)
+IDEs provide comprehensive facilities to programmers for software development.
+
+- **Examples:**
+    - Microsoft Visual Studio
+    - JetBrains IntelliJ IDEA
+    - Eclipse
+
+---
+
+## 4. Malicious Software (Malware)
+Malware is software designed to harm, exploit, or otherwise compromise computer systems.
+
+### Viruses
+Viruses attach themselves to legitimate programs and spread when the infected programs are executed.
+
+### Worms
+Worms are self-replicating programs that spread without user intervention, often exploiting network vulnerabilities.
+
+### Trojans
+Trojans disguise themselves as legitimate software but perform malicious activities once installed.
+
+### Spyware
+Spyware secretly monitors user activity and collects information without their knowledge.
+
+---
+
+## 5. Software Development Lifecycle (SDLC)
+The SDLC is a process for planning, creating, testing, and deploying software applications.
+
+- **Phases:**
+    - **Requirement Analysis:** Defining user needs and system requirements.
+    - **Design:** Planning the architecture and components of the software.
+    - **Implementation:** Writing and compiling the code.
+    - **Testing:** Verifying that the software functions as intended.
+    - **Deployment:** Releasing the software to users.
+    - **Maintenance:** Updating and fixing software after release.
+
+---
+
+## 6. Software Licensing
+Software licensing governs the use and distribution of software.
+
+- **Types:**
+    - **Proprietary License:** Software that is privately owned and restricted.
+    - **Open Source License:** Software that is freely available for use, modification, and distribution.
+    - **Freeware:** Software that is available for free but with certain usage restrictions.
+    - **Shareware:** Software that is available for free on a trial basis, with the option to purchase a full version.
+
+---
+
 
 
 # Networking
