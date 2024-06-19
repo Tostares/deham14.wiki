@@ -1,4 +1,10 @@
-## AWS Services
+# AWS Services
+
+- [AWS Services](#AWS_Services)
+- [Pricing/Costs](#Pricing/Costs)
+- [Support Plans](#Support_Plans)
+- [Disaster Recovery Strategies](#Disaster_Recovery_Strategies)
+
 
 ### Compute
 
@@ -345,7 +351,7 @@
 
 
 
-## Pricing/Costs
+# Pricing/Costs
 
 | Service                     | Description                                                                                  | Key Features                                                            | Use Cases                                           |
 |-----------------------------|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|-----------------------------------------------------|
@@ -362,7 +368,7 @@
 
 
 
-## Support Plans
+# Support Plans
 
 
 ![Screenshot 2024-06-18 at 09 48 57](https://github.com/Tostares/deham14/assets/92633613/3023ae13-6ae6-48ed-a957-664169ac91ce)
@@ -395,7 +401,7 @@
 - **Case Severity / Response Time**: Specific response times based on case severity (e.g., critical issues).
 
 
-## Disaster Recovery Strategies
+# Disaster Recovery Strategies
 
 
 ![image](https://github.com/Tostares/deham14/assets/92633613/4624fb88-29c6-4780-bcc2-654ff0f7daa7)
