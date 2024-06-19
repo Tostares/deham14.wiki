@@ -4,41 +4,12 @@ Welcome to the Basic IT Knowledge wiki. Here you will find fundamental informati
 
 !!!This is AI Generated!!!
 
-## Contents
-1. [Hardware](hardware)
-2. [Software](software)
-3. [Networking](networking)
-4. [Security](security)
-5. [Operating Systems](operating-systems)
-6. [Cloud Computing](cloud-computing)
-
 
 # Hardware
 
 ## Overview
 Computer hardware refers to the physical components that make up a computer system. These components interact with software to perform a wide range of functions, from basic operations to complex processing tasks. This wiki provides an overview of the main hardware components and their functions.
 
----
-
-## Table of Contents
-
-1. **Central Processing Unit (CPU)**
-2. **Motherboard**
-3. **Memory (RAM)**
-4. **Storage Devices**
-    - Hard Disk Drive (HDD)
-    - Solid State Drive (SSD)
-5. **Power Supply Unit (PSU)**
-6. **Graphics Processing Unit (GPU)**
-7. **Peripheral Devices**
-    - Input Devices
-    - Output Devices
-8. **Cooling Systems**
-9. **Network Components**
-    - Network Interface Card (NIC)
-    - Modem
-    - Router
-10. **Expansion Cards**
 
 ---
 
