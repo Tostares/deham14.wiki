@@ -1,4 +1,4 @@
-# Table of Contents
+Table of Contents
 
 - [Install MySQL Client on EC2](#install-mysql-client-on-ec2)
 - [MySQL Data Types](#mysql-data-types)
