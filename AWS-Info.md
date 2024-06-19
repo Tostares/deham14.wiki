@@ -1,11 +1,5 @@
 # AWS Services
 
-- [AWS Services](#AWS_Services)
-- [Pricing/Costs](#Pricing/Costs)
-- [Support Plans](#Support_Plans)
-- [Disaster Recovery Strategies](#Disaster_Recovery_Strategies)
-
-
 ### Compute
 
 - **EC2**
