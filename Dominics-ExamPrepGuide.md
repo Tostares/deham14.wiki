@@ -1,3 +1,8 @@
+!!! not up to date !!!
+check the original here:
+https://github.com/drdominicsingaraj/ccp/blob/main/AWSCloudPractitionerExamGuide.md
+
+
 # AWS Cloud practitioner Study Guide
 
 ## Cloud Service Models Comparison
