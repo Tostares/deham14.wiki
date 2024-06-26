@@ -1,10 +1,39 @@
 Table of Contents
 
+- [Install MySQL example database on local machine](#install-mysql-example-database-on-local-machine)
 - [Install MySQL Client on EC2](#install-mysql-client-on-ec2)
 - [MySQL Data Types](#mysql-data-types)
 - [Most Used SQL Commands](#most-used-sql-commands)
 
+# Install MySQL example database on local machine
 
+```
+#install mysql
+brew install mysql
+
+#start mysql service
+mysql.server start
+
+#run the mysql security script and create a password
+sudo mysql_secure_installation
+
+#connect to the mysql server | -h for host of mysql (in this case localhost) | -u for the user | -p to prompt for the password
+sudo mysql -h localhost -u root -p
+
+#exit from database
+#create a drectory to clone example database to
+
+#clone the example database
+git clone https://github.com/datacharmer/test_db.git
+
+#move to the cloned directory
+
+#import the employees.sql file into the database
+mysql -u root -p < employees.sql
+
+#login to mysql
+mysql -u root -p
+```
 
 # Install MySQL Client on EC2
 
