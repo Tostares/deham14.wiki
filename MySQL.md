@@ -75,7 +75,7 @@ git clone https://github.com/datacharmer/test_db.git                            
 
 | Command                  | Description                                                                                  |
 |--------------------------|----------------------------------------------------------------------------------------------|
-| `SELECT`                 | Retrieves data from one or more tables.                                                       |
+| `SELECT`...`FROM`...     | Retrieves data from one or more tables.                                                       |
 | `INSERT INTO`            | Adds new records into a table.                                                               |
 | `UPDATE`                 | Modifies existing records in a table.                                                        |
 | `DELETE FROM`            | Removes existing records from a table.                                                       |
